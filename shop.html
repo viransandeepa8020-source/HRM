@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | HRM Aesthetics</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: { 500: '#D4AF37', 600: '#B08D2C', 700: '#8A6D22' },
+                        cream: '#FAFAFA',
+                        dark: '#1A1A1A',
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            background-color: #FAFAFA;
+            color: #1A1A1A;
+        }
+
+        .glass-nav {
+            background: rgba(250, 250, 250, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased">
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="font-serif text-3xl font-bold tracking-widest text-gold-600">HRM</a>
+                </div>
+                <div class="hidden md:flex space-x-10 items-center">
+                    <a href="index.html"
+                        class="text-gray-500 hover:text-gold-600 font-medium text-sm tracking-widest uppercase">Home</a>
+                    <a href="about.html"
+                        class="text-gray-500 hover:text-gold-600 transition-colors font-medium text-sm tracking-widest uppercase">The
+                        Story</a>
+                    <a href="shop.html"
+                        class="text-gold-600 transition-colors font-medium text-sm tracking-widest uppercase">Shop</a>
+                    <a href="contact.html"
+                        class="text-gray-500 hover:text-gold-600 transition-colors font-medium text-sm tracking-widest uppercase">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-dark focus:outline-none">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream border-t border-gray-200">
+            <div class="px-4 py-4 space-y-2">
+                <a href="index.html"
+                    class="block px-3 py-3 text-gray-500 font-medium uppercase tracking-widest text-sm text-center">Home</a>
+                <a href="about.html"
+                    class="block px-3 py-3 text-gray-500 font-medium uppercase tracking-widest text-sm text-center">The
+                    Story</a>
+                <a href="shop.html"
+                    class="block px-3 py-3 text-gold-600 font-medium uppercase tracking-widest text-sm text-center">Shop</a>
+                <a href="contact.html"
+                    class="block px-3 py-3 text-gray-500 font-medium uppercase tracking-widest text-sm text-center">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Details -->
+    <section class="pt-32 pb-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- Product Image -->
+                <div class="bg-white p-10 flex items-center justify-center shadow-sm">
+                    <img src="assets/images/hero.png" alt="HRM Cream"
+                        class="w-full max-w-md h-auto hover:scale-105 transition-transform duration-700">
+                </div>
+                <!-- Details -->
+                <div class="flex flex-col justify-center">
+                    <h1 class="font-serif text-4xl md:text-5xl font-bold mb-4 text-dark">HRM <span
+                            class="italic font-light text-gold-500">Radiance</span> Cream</h1>
+                    <div class="flex items-center mb-6">
+                        <div class="flex text-gold-500 mr-3">
+                            <svg class="h-5 w-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="h-5 w-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="h-5 w-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="h-5 w-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                            <svg class="h-5 w-5 fill-current" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                            </svg>
+                        </div>
+                        <span class="text-sm text-gray-500 uppercase tracking-widest">(124 Reviews)</span>
+                    </div>
+                    <p class="text-2xl font-semibold mb-6">$85.00 <span
+                            class="text-base text-gray-500 font-light">USD</span></p>
+                    <p class="text-gray-600 font-light leading-relaxed mb-10 text-lg">
+                        Our signature rich, illuminating face cream. Deeply hydrates and instantly restores your skin's
+                        natural brilliance. Perfect for daily use to repair, protect, and glow.
+                    </p>
+
+                    <div class="mb-8">
+                        <label
+                            class="block text-sm uppercase tracking-widest text-dark font-semibold mb-3">Quantity</label>
+                        <div class="flex items-center border border-gray-300 w-32">
+                            <button class="px-4 py-3 text-gray-500 hover:text-dark transition-colors">-</button>
+                            <input type="text" value="1"
+                                class="w-full text-center bg-transparent border-none focus:outline-none" readonly>
+                            <button class="px-4 py-3 text-gray-500 hover:text-dark transition-colors">+</button>
+                        </div>
+                    </div>
+
+                    <button
+                        class="w-full bg-dark text-white py-5 uppercase tracking-widest text-sm font-semibold hover:bg-gold-600 transition-colors duration-300 mb-4"
+                        onclick="alert('Added to cart successfully!')">Add to Cart</button>
+                    <p class="text-sm text-center text-gray-500 font-light mt-2">Free worldwide shipping over $150</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-10 mt-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <a href="index.html" class="font-serif text-3xl font-bold tracking-widest text-gold-500 block mb-4">HRM</a>
+            <p class="text-gray-500 text-sm font-light">&copy; 2026 HRM Aesthetics. All rights reserved.</p>
+        </div>
+    </footer>
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HRM Aesthetics | Premium Radiance Cream</title>
+    <meta name="description" content="Discover HRM Skincare. The luxury cream that gives you a natural, radiant, and youthful glow.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            100: '#FDF1DD',
+                            200: '#F9DFB0',
+                            300: '#F5CE83',
+                            400: '#F2BD56',
+                            500: '#D4AF37', // classic gold
+                            600: '#B08D2C',
+                            700: '#8A6D22',
+                        },
+                        cream: '#FAFAFA',
+                        dark: '#1A1A1A',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #FAFAFA; color: #1A1A1A; }
+        .glass-nav {
+            background: rgba(250, 250, 250, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #FFF9EB 0%, #FAFAFA 100%);
+        }
+        .fade-in-up {
+            animation: fadeInUp 1s ease-out forwards;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        
+        @keyframes fadeInUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .img-hover-zoom {
+            overflow: hidden;
+        }
+        .img-hover-zoom img {
+            transition: transform 0.8s ease;
+        }
+        .img-hover-zoom:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold-500 selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="font-serif text-3xl font-bold tracking-widest text-gold-600">HRM</a>
+                </div>
+                <div class="hidden md:flex space-x-10 items-center">
+                    <a href="index.html" class="text-gold-600 font-medium text-sm tracking-widest uppercase">Home</a>
+                    <a href="about.html" class="text-gray-500 hover:text-gold-600 transition-colors font-medium text-sm tracking-widest uppercase">The Story</a>
+                    <a href="shop.html" class="text-gray-500 hover:text-gold-600 transition-colors font-medium text-sm tracking-widest uppercase">Shop</a>
+                    <a href="contact.html" class="text-gray-500 hover:text-gold-600 transition-colors font-medium text-sm tracking-widest uppercase">Contact</a>
+                    <a href="shop.html" class="px-7 py-3 bg-dark text-white hover:bg-gold-600 transition-colors duration-300 rounded-none text-sm font-semibold tracking-widest uppercase shadow-lg shadow-gray-200/50">Buy Now</a>
+                </div>
+                <!-- Mobile button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-dark hover:text-gold-600 focus:outline-none">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream border-t border-gray-200">
+            <div class="px-4 py-4 space-y-2">
+                <a href="index.html" class="block px-3 py-3 text-gold-600 font-medium uppercase tracking-widest text-sm text-center">Home</a>
+                <a href="about.html" class="block px-3 py-3 text-gray-500 font-medium uppercase tracking-widest text-sm text-center">The Story</a>
+                <a href="shop.html" class="block px-3 py-3 text-gray-500 font-medium uppercase tracking-widest text-sm text-center">Shop</a>
+                <a href="contact.html" class="block px-3 py-3 text-gray-500 font-medium uppercase tracking-widest text-sm text-center">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden hero-gradient">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+                <div class="text-center lg:text-left fade-in-up">
+                    <p class="text-gold-600 font-medium tracking-widest uppercase mb-4 text-sm">Introducing The Ultimate Luxury</p>
+                    <h1 class="font-serif text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-dark mb-6">
+                        Reveal Your<br><span class="text-gold-500 italic font-light">True Radiance</span>
+                    </h1>
+                    <p class="mt-4 text-lg md:text-xl text-gray-600 mb-10 max-w-2xl mx-auto lg:mx-0 font-light leading-relaxed">
+                        Experience the transformative power of HRM. A meticulously crafted formula for youthful, hydrated, and deeply nourished skin.
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start space-y-4 sm:space-y-0 sm:space-x-6">
+                        <a href="shop.html" class="px-10 py-4 bg-dark text-white hover:bg-gold-600 transition-colors duration-300 rounded-none text-sm font-semibold tracking-widest uppercase text-center shadow-2xl hover:shadow-gold-500/30">Discover HRM</a>
+                        <a href="about.html" class="px-10 py-4 bg-transparent border border-dark text-dark hover:border-gold-600 hover:text-gold-600 transition-colors duration-300 rounded-none text-sm font-semibold tracking-widest uppercase text-center">Explore Ingredients</a>
+                    </div>
+                </div>
+                <div class="mt-16 lg:mt-0 relative fade-in-up delay-200">
+                    <div class="absolute inset-0 bg-gold-200 rounded-full blur-3xl opacity-30 animate-pulse"></div>
+                    <img src="assets/images/hero.png" alt="HRM Premium Cream Jar" class="relative w-full h-auto max-w-lg mx-auto drop-shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl text-dark font-bold mb-4">Why Choose HRM?</h2>
+                <div class="w-16 h-0.5 bg-gold-500 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="text-center p-6 transition-transform hover:-translate-y-2 duration-300">
+                    <div class="w-16 h-16 bg-gold-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Anti-Aging Properties</h3>
+                    <p class="text-gray-600 font-light">Reduce fine lines and wrinkles effectively with our potent formula.</p>
+                </div>
+                <div class="text-center p-6 transition-transform hover:-translate-y-2 duration-300">
+                    <div class="w-16 h-16 bg-gold-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Deep Hydration</h3>
+                    <p class="text-gray-600 font-light">Lock in moisture for 48 hours, leaving your skin plump and soft.</p>
+                </div>
+                <div class="text-center p-6 transition-transform hover:-translate-y-2 duration-300">
+                    <div class="w-16 h-16 bg-gold-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-8 h-8 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Natural Glow</h3>
+                    <p class="text-gray-600 font-light">Revive dull skin and reveal a luminous, healthy complexion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Side-by-side Section -->
+    <section class="py-24 bg-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="img-hover-zoom order-2 lg:order-1">
+                    <img src="assets/images/model.png" alt="Glowing Skin Model" class="w-full h-auto shadow-2xl">
+                </div>
+                <div class="order-1 lg:order-2">
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold mb-6 text-dark leading-tight">The secret to <br><span class="text-gold-500 italic font-light">flawless skin.</span></h2>
+                    <p class="text-gray-600 mb-8 leading-relaxed font-light text-lg">
+                        Our experts have spent years perfecting HRM. We source the finest organic ingredients from around the world to deliver unparalleled results. Every application is a moment of pure luxury.
+                    </p>
+                    <ul class="space-y-4 mb-10">
+                        <li class="flex items-center text-dark"><svg class="w-5 h-5 text-gold-500 mr-3" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> 100% Organic Extracts</li>
+                        <li class="flex items-center text-dark"><svg class="w-5 h-5 text-gold-500 mr-3" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Cruelty-Free & Vegan</li>
+                        <li class="flex items-center text-dark"><svg class="w-5 h-5 text-gold-500 mr-3" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Dermatologist Approved</li>
+                    </ul>
+                    <a href="about.html" class="inline-block border-b-2 border-gold-500 text-dark hover:text-gold-600 uppercase tracking-widest text-sm font-semibold pb-1 transition-colors">Read the story</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="index.html" class="font-serif text-3xl font-bold tracking-widest text-gold-500 block mb-6">HRM</a>
+                    <p class="text-gray-400 font-light max-w-sm mb-6">Luxury skincare designed to enhance your natural beauty and boost your confidence daily.</p>
+                </div>
+                <div>
+                    <h4 class="text-sm uppercase tracking-widest font-semibold text-gold-500 mb-6">Navigation</h4>
+                    <ul class="space-y-4">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors">The Story</a></li>
+                        <li><a href="shop.html" class="text-gray-400 hover:text-white transition-colors">Shop</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-sm uppercase tracking-widest font-semibold text-gold-500 mb-6">Contact</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li>hello@hrmcream.com</li>
+                        <li>+94 77 123 4567</li>
+                        <li>Colombo, Sri Lanka</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-16 pt-8 text-center text-gray-500 text-sm font-light">
+                <p>&copy; 2026 HRM Aesthetics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Navbar styling on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>

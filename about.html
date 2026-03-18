@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Story | HRM Aesthetics</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: { 500: '#D4AF37', 600: '#B08D2C' },
+                        cream: '#FAFAFA',
+                        dark: '#1A1A1A',
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] }
+                }
+            }
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            background-color: #FAFAFA;
+            color: #1A1A1A;
+        }
+
+        .glass-nav {
+            background: rgba(250, 250, 250, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased">
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="font-serif text-3xl font-bold tracking-widest text-gold-600">HRM</a>
+                </div>
+                <div class="hidden md:flex space-x-10 items-center">
+                    <a href="index.html"
+                        class="text-gray-500 hover:text-gold-600 font-medium text-sm tracking-widest uppercase">Home</a>
+                    <a href="about.html"
+                        class="text-gold-600 transition-colors font-medium text-sm tracking-widest uppercase">The
+                        Story</a>
+                    <a href="shop.html"
+                        class="text-gray-500 hover:text-gold-600 transition-colors font-medium text-sm tracking-widest uppercase">Shop</a>
+                    <a href="contact.html"
+                        class="text-gray-500 hover:text-gold-600 transition-colors font-medium text-sm tracking-widest uppercase">Contact</a>
+                    <a href="shop.html"
+                        class="px-7 py-3 bg-dark text-white hover:bg-gold-600 transition-colors duration-300 rounded-none text-sm font-semibold tracking-widest uppercase">Buy
+                        Now</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-dark focus:outline-none">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream border-t border-gray-200">
+            <div class="px-4 py-4 space-y-2">
+                <a href="index.html"
+                    class="block px-3 py-3 text-gray-500 font-medium uppercase tracking-widest text-sm text-center">Home</a>
+                <a href="about.html"
+                    class="block px-3 py-3 text-gold-600 font-medium uppercase tracking-widest text-sm text-center">The
+                    Story</a>
+                <a href="shop.html"
+                    class="block px-3 py-3 text-gray-500 font-medium uppercase tracking-widest text-sm text-center">Shop</a>
+                <a href="contact.html"
+                    class="block px-3 py-3 text-gray-500 font-medium uppercase tracking-widest text-sm text-center">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Content -->
+    <section class="pt-40 pb-20 bg-dark text-white text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <h1 class="font-serif text-5xl md:text-6xl font-bold mb-6">Our Legacy <span
+                    class="italic text-gold-500 font-light">of Beauty</span></h1>
+            <p class="text-gray-300 text-lg font-light">The journey to creating the world's most luxurious skincare
+                starts with nature.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-serif text-4xl text-dark font-bold mb-6">Power in <span
+                            class="text-gold-500 italic font-light">Ingredients</span></h2>
+                    <p class="text-gray-600 font-light leading-relaxed mb-6 text-lg">
+                        We believe that everything your skin needs can be found in nature. That is why HRM is formulated
+                        with rare, potent botanical extracts designed to rejuvenate at a cellular level.
+                    </p>
+                    <p class="text-gray-600 font-light leading-relaxed mb-10 text-lg">
+                        Meticulously crafted over years of research, each ingredient serves a deliberate purpose—whether
+                        it is brightening, smoothing, or intensely hydrating. Experience skincare that doesn't just rest
+                        on the surface, but genuinely transforms.
+                    </p>
+                </div>
+                <div>
+                    <img src="assets/images/ingredients.png" alt="Natural Ingredients" class="w-full h-auto shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <a href="index.html" class="font-serif text-3xl font-bold tracking-widest text-gold-500 block mb-6">HRM</a>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-gray-500 text-sm font-light">
+                <p>&copy; 2026 HRM Aesthetics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
+</body>
+
+</html>
